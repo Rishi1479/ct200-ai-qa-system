@@ -131,22 +131,6 @@ python main.py input/document.pdf -v
   }
 }
 ```
-API Endpoints
-Ingestion
-POST /ingest: Upload and parse a PDF document.
-Browsing and Versioning
-GET /documents/{document_id}/sections: List top-level sections of a document.
-GET /nodes/{node_id}: Retrieve a specific node and its children.
-GET /documents/{document_id}/search: Search across node headings and body text.
-GET /nodes/{node_id}/diff: View changes for a specific node across versions.
-GET /documents/{document_id}/versions/{old_v}/diff/{new_v}: Compare two full document versions.
-Selections
-POST /selections: Create a named selection of document nodes.
-GET /selections/{selection_id}: Retrieve a selection with node staleness status.
-Generation
-POST /selections/{selection_id}/generate: Generate QA test cases for a selection.
-GET /selections/{selection_id}/generations: List all generations for a selection.
-GET /generations/{generation_id}: Retrieve a specific generation with staleness status.
 
 ## Content Block Types
 
